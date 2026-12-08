@@ -30,5 +30,6 @@
 
 2PACX-1vS3w-xYpLenZusLzInnw4v2ng3Wzk2bUYAW4lqvjgIeJZBuEvp9tKg0AtZ5Hwl6lJnVhcqNUq5WfX7L
 
+## Страница выглядит так
 
 ![Визуал](./🎲WheelOfGames.png)
